@@ -1,0 +1,7 @@
+id = "cognito_user_privesc"
+description = "Create a new Cognito user and add them to a high-privilege group"
+required_permissions = [
+  "cognito-idp:ListUserPools",
+  "cognito-idp:AdminCreateUser",
+  "cognito-idp:AdminAddUserToGroup"
+]

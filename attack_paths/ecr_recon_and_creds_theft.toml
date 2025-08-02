@@ -1,0 +1,9 @@
+id = "ecr_recon_and_creds_theft"
+description = "Use ECR to enumerate repos/images, scan, extract credentials"
+required_permissions = [
+  "ecr:DescribeRepositories",
+  "ecr:DescribeImages",
+  "ecr:BatchGetImage",
+  "ecr:GetAuthorizationToken",
+  "ecr:StartImageScan"
+]

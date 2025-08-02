@@ -1,0 +1,8 @@
+id = "ecr_sagemaker_backdoor"
+description = "Push malicious ECR image and deploy via SageMaker model/endpoint"
+required_permissions = [
+  "ecr:PutImage",
+  "sagemaker:CreateModel",
+  "sagemaker:CreateEndpoint",
+  "sagemaker:UpdateEndpoint"
+]
